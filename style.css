@@ -1,16 +1,116 @@
-h1{
-    color: red;
-    font-size: xx-large ;
-    font-family: 'Times New Roman', Times, serif;
-    font-style: italic;
+h1 {
+  color: red;
+  font-size: xx-large;
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
 }
-p{
-    color: blueviolet;
-    font-size: xx-large;
-    font-family: 'Times New Roman', Times, serif;
-    font-style: italic;
+p {
+  color:#ffadd2;
+  font-size: xx-large;
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
 }
-pre{
-    white-space: pre-wrap;
-    overflow-wrap: break-word;
+
+a{
+  color: #ffadd2;
+}
+
+
+#effect-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 99999;
+}
+
+.particle {
+  position: absolute;
+  top: -30px;
+  animation: flowerFall linear forwards;
+  pointer-events: none;
+}
+
+@keyframes flowerFall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+.bubble-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 30px;
+}
+
+.bubble {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffd6e7, #c9e7ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-decoration: none;
+  font-size: 27px;
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+  position: relative;
+}
+
+.bubble span {
+  font-size: 11px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.bubble:hover {
+  transform: scale(1.2) translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 150, 190, 0.4);
+  background: linear-gradient(135deg, #ffadd2, #a8d8ff);
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+ body {
+    background-image: url("https://th.bing.com/th/id/R.96a09c3a536f7d92d216a4a177e52b74?rik=gsk%2bAeSS%2bmf5XA&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.content-box {
+    display: flow-root;
+    width: fit-content;
+    max-width: 85%;
+    margin: 20px auto;
+    padding: 5px 15px;
+
+    background: rgba(44, 44, 43, 0.65);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+
+    height: auto;
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+.content-box p {
+    margin: 5px 0;
+    line-height: 1.6;
 }
